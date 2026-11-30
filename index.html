@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Panda 🐼💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/music/birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" class="music-button" onclick="toggleMusic()">♫ Music</button>
+
+    <!-- WELCOME SCREEN -->
+    <section id="welcome" class="screen welcome">
+        <div class="welcome-card">
+            <div class="small-heart">♡</div>
+
+            <p class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</p>
+
+            <h1>Hey, My Panda! 🐼</h1>
+
+            <p>Some memories are too special to be forgotten...</p>
+            <p>So I made a little place for ours. 💜</p>
+
+            <!-- COVER PHOTO ADDED HERE -->
+            <img
+                src="assets/photos/panda-cover.jpeg"
+                alt="You and Me Always"
+                class="welcome-photo"
+            >
+
+            <button onclick="enterWorld()">Enter My Little World ✨</button>
+        </div>
+    </section>
+
+    <main id="mainContent" hidden>
+
+        <!-- HEADER -->
+        <header class="top">
+            <p>OUR LITTLE STORY</p>
+            <h1>Eight Chapters of Us 💜</h1>
+            <p>A collection of memories I'll always keep close.</p>
+        </header>
+
+        <!-- CHAPTER NAVIGATION -->
+        <nav id="chapterNav" class="chapter-nav">
+            <button onclick="showChapter(0)">01</button>
+            <button onclick="showChapter(1)">02</button>
+            <button onclick="showChapter(2)">03</button>
+            <button onclick="showChapter(3)">04</button>
+            <button onclick="showChapter(4)">05</button>
+            <button onclick="showChapter(5)">06</button>
+            <button onclick="showChapter(6)">07</button>
+            <button onclick="showChapter(7)">08</button>
+        </nav>
+
+        <div id="chapters">
+
+            <!-- CHAPTER 01 -->
+            <section class="chapter active">
+                <p class="chapter-number">CHAPTER 01</p>
+                <h2>The Buzz Cut & Those Two Emojis 🤣👀</h2>
+
+                <img src="assets/photos/first-meeting.jpeg" alt="Our first memory">
+
+                <p>
+                    “Namma first meet institute-la dhaan. Appo naan buzz haircut pannirundhen! 😂 Nee Snapchat-la 🤣👀 nu emoji send pannirundha. Yaarukku theriyum, andha rendu emojis-la start aana conversation, oru beautiful friendship-ah maarumnu! Andha small moment-la dhaan namma bond start aachu. 💜”
+
+                    Sometimes, the best friendships start with the silliest moments.
+                </p>
+            </section>
+
+            <!-- CHAPTER 02 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 02</p>
+                <h2>The First Bike Ride 🛵💜</h2>
+
+                <img src="assets/photos/first-bike-ride.jpeg" alt="First bike ride">
+
+                <p>
+                    “Un interview-kaga namma first time bike-la pona day! Semma veyil… 🥵 But honestly, that ride became one of the most special days in my life. Veyil evlo adhigama irundhaalum, andha journey-oda memories enakku eppovume special. Un kooda pona first bike ride — I'll never forget it!”
+
+                    The sun was hot, but the memory is forever warm. ☀️
+                </p>
+            </section>
+
+            <!-- CHAPTER 03 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 03</p>
+                <h2>Two Days, Double the Memories 🎬</h2>
+
+                <div class="photo-grid">
+                    <img src="assets/photos/murugan-temple.jpeg" alt="Murugan temple">
+                    <img src="assets/photos/anbil-avan.jpeg" alt="Movie memory">
+                </div>
+
+                <p>
+                    “And the very next day… namma morning Murugan temple-ku ponom. 🙏 Adhukkapparam bike-la movie paaka ponom — Anbil Avan! One day interview ride, next day temple and movie ride. Rendu naalum en life-la marakka mudiyadha special days. Un kooda create panna indha memories ellame priceless!”
+
+                    From temple blessings to movie memories — all on two wheels. 💜
+                </p>
+            </section>
+
+            <!-- CHAPTER 04 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 04</p>
+                <h2>Another Ride, Another Memory 🛵</h2>
+
+                <img src="assets/photos/kapaleeswarar-temple.jpeg" alt="Temple memory">
+
+                <p>
+                    “Adhukkapparam namma Kapaleeswarar Temple-ku bike-la ponom. 💜 Innum oru ride, innum oru special memory! Destination mattum illa, un kooda spend panna andha time, conversations, and journey ellame special. Every ride with you became a memory worth keeping.”
+
+                    Some journeys become memories that stay forever. 🌸
+                </p>
+            </section>
+
+            <!-- CHAPTER 05 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 05</p>
+                <h2>A Peaceful Evening Together 🌆</h2>
+
+                <div class="text-memory">
+                    <span>✦ A memory without a photograph ✦</span>
+
+                    <p>
+                        “Apparam namma Chennai Tower Park-ku evening time-la ponom. Andha evening romba jolly-ah, nimmadhiya irundhuchu. Un kooda spend panna andha peaceful moments enakku romba special.”
+
+                        “But unfortunately, andha night-ey unakku heavy fever vandhuchu. Un friend enakku inform pannappo, enakku oru maari aayiduchu. Next day unna force panni hospital-ku kootitu ponen. First GH-ku ponom, but anga treatment kidaikkala. Apparam innoru hospital-ku poi unakku treatment eduthom. Andha bike ride easy-ah marakka mudiyadhu.”
+
+                        “Unakku health sari illadha nerathula unna ippadi paathukka mudinjadhu enakku important. Un happiness mattum illa, un health and well-being-um enakku mukkiyam.”
+
+                        Friendship is also being there when things aren't okay. 💜
+                    </p>
+                </div>
+            </section>
+
+            <!-- CHAPTER 06 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 06</p>
+                <h2>The First Beach Day 💜</h2>
+
+                <img src="assets/photos/marina-first-visit.jpeg" alt="First Marina visit">
+
+                <h3>Double Treat – Another Marina Day 🌅</h3>
+
+                <p>
+                    “Unna relax panna vaikanum nu next day Marina Beach-ku kootitu pogalam nu plan pannen. Nee beach nu sonna odaney kutty kuzhandha maari excited-ah vandha! 😂 Sea breeze, evening walk, bike ride… and most importantly, namma first time hand hold pannadhu. Andha moment enakku romba special.
+                </p>
+
+                <img src="assets/photos/marina-second-visit.jpeg" alt="Second Marina visit">
+
+                <h3>The Coffee Shop Moment ☕</h3>
+
+                <p>
+                    “Adhukkapparam again same beach-ku ponom. Same evening walk, lots and lots of talks, hand holding and another bike ride. Return varumbodhu nee en shoulder-la lean pannitu konjam sogama irundha. Appo nee oru cute little Panda maari irundha. 🐼 Andha moment innum en kannu munnadi irukku.”
+                </p>
+
+                <img src="assets/photos/coffee-shop.jpeg" alt="Coffee shop">
+
+                <p>
+                    “Coffee shop-la yenakkaga nee azhudhadhai naan en life-la marakkave maaten. Unna appadi paathadhum yenakkum oru maari aayiduchu. Andha moment words-la explain panna mudiyadha alavukku emotional-ah irundhuchu. Some moments don't need photographs; they stay in our hearts forever. 💜”
+
+                    Two beach days, countless conversations, and memories I'll always keep.
+                </p>
+            </section>
+
+            <!-- CHAPTER 07 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 07</p>
+                <h2>Our Last Outing… For Now 🌸</h2>
+
+                <div class="photo-grid">
+                    <img src="assets/photos/last-tower-park.jpeg" alt="Last Tower Park visit">
+                    <img src="assets/photos/thatha-blessing.jpeg" alt="A special blessing">
+                </div>
+
+                <p>
+                    “Namma last outing Tower Park-ku ponadhu. Because next day nee un native place-ku poga pora. Andha evening namma park-la spend pannom. Anga pen sale pannitu irundha andha thatha, namakku kudutha blessing… adhuvum oru marakka mudiyadha moment. 🥹”
+                </p>
+
+                <p>
+                    “Adhukkapparam eppo again meet pannuvom nu theriyala. Konjam sadness irundhuchu, but adhoda kooda oru hope-um irundhuchu… seekiramae again meet pannuvom nu. Distance vandhaalum namma memories ellam en kooda dhaan irukkum. 💜”
+
+                    Some goodbyes are filled with hope for another beautiful beginning.
+                </p>
+            </section>
+
+            <!-- CHAPTER 08 -->
+            <section class="chapter">
+                <p class="chapter-number">CHAPTER 08</p>
+                <h2>Two Keychains & One Special Pendant 🫶</h2>
+
+                <div class="photo-grid">
+                    <img src="assets/photos/two-keychains.jpeg" alt="Two keychains">
+                    <img src="assets/photos/hand-holding-pendant.jpeg" alt="Special pendant">
+                </div>
+
+                <p>
+                    “Apparam nee yenakkaga vaangi kudutha gifts… two keychains, one hand-holding pendant, adhoda cute-ah lovable notes. 💜 Andha gifts-ah paathadhum enakku azhugaiye vandhruchu. Evlo small gifts-ah irundhaalum, adhula nee kaamicha love and care romba perusu.”
+                </p>
+
+                <p>
+                    “Andha hand-holding pendant-ah naan innum maatikittu irukken. Adhu just oru pendant illa Panda… un memories-ah en kooda vechikura oru small piece. Adha paarkkumbodhellam nee nyabagam varuva.”
+                </p>
+            </section>
+
+        </div>
+
+        <!-- CHAPTER NAVIGATION BUTTONS -->
+        <div class="navigation">
+            <button id="previousButton" onclick="changeChapter(-1)">← Previous</button>
+            <button id="nextButton" onclick="changeChapter(1)">Next Chapter →</button>
+        </div>
+
+        <!-- BIRTHDAY SECTION -->
+        <section id="birthday" class="birthday-section">
+            <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+
+            <h1>Happy Birthday, Panda! 🐼💜</h1>
+
+            <div class="cake" onclick="blowCandles()">🎂</div>
+
+            <p id="cakeMessage">Make a wish and tap the cake! ✨</p>
+
+            <button onclick="blowCandles()">Blow the Candles 🕯️</button>
+
+            <div class="letter">
+                <h2>A Little Letter For You 💌</h2>
+
+                <p>Dear Panda,</p>
+
+                <p>
+                    Thank you for becoming one of the most beautiful parts of my story. Every little memory with you means more than words can explain.
+                </p>
+
+                <p>
+                    May your life always be filled with happiness, love and beautiful surprises.
+                </p>
+
+                <p>With lots of love,</p>
+                <p>Bantuu! 💜</p>
+            </div>
+        </section>
+
+        <!-- FINAL SURPRISE -->
+        <section class="final-section">
+
+            <img
+                src="assets/photos/panda-final-surprise.jpeg"
+                alt="A final memory"
+                class="final-memory-photo"
+            >
+
+            <h1>Miss You So Much, Panda! 🐼</h1>
+
+            <p>
+                “Distance evlo irundhaalum, namma memories enakku eppovume close-ah dhaan irukkum. Seekirama meet pannuvom nu namburen. Until then, indha pendant-um namma memories-um en kooda irukkum. Love you, Panda! 💜”
+
+                Some gifts are small. The feelings behind them are priceless.
+            </p>
+
+            <p>
+                Panda, this is not the end of our story. It's just a pause before our next beautiful chapter. Happy Birthday! 🐼💜
+            </p>
+
+            <p class="final-heart">Forever a special memory. ♡</p>
+        </section>
+
+        <footer>Made with endless love 💜 Just for my Panda.</footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
